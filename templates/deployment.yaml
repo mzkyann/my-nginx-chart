@@ -17,10 +17,12 @@ spec:
         image: {{ .Values.image.repository }}:{{ .Values.image.tag }}
         ports:
         - containerPort: 80
+        # BAGIAN INI HARUS BENAR
         volumeMounts:
         - name: html-volume
           mountPath: /usr/share/nginx/html/index.html
           subPath: index.html
+      # BAGIAN INI JUGA HARUS BENAR
       volumes:
       - name: html-volume
         configMap:
